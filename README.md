@@ -88,6 +88,7 @@ Al ejecutar aparece un menú por consola:
 3. Registrar Socio Anual
 4. Listar Socios Registrados
 5. Salir
+6. Demostracion de flujo (Debug)
 ```
 
 Para registrar un socio se ingresa el nombre y el medio de pago. El programa crea el socio

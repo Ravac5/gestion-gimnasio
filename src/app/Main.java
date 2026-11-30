@@ -95,6 +95,8 @@ public class Main {
         registrados.add(socio3);
         socio3.cobrarCuota("Transferencia Bancaria").imprimirFactura();;
         listarSocios();
-        registrados.clear();
+        registrados.remove(socio1);
+        registrados.remove(socio2);
+        registrados.remove(socio3);
     }
 }
