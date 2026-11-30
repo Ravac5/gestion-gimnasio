@@ -39,13 +39,15 @@ public class Main {
                 } else {
                     System.out.println("Ingrese nombre del socio");
                     String nombre = sc.nextLine();
-                    if (nombre.isBlank() || nombre.isEmpty()){
-                        throw new IllegalArgumentException("Error! nombre vacio");
+                    if (nombre.isBlank()){
+                        System.out.println("Nombre no valido!");
+                        continue;
                     }
                     System.out.println("Ingrese el medio de pago");
                     String medio = sc.nextLine();
-                    if (medio.isBlank() || medio.isEmpty()){
-                        throw new IllegalArgumentException("Error! medio vacio");
+                    if (medio.isBlank()){
+                        System.out.println("Medio no valido!");
+                        continue;
                     }
                     Socio socio = creador.crearSocio(nombre);
                     registrados.add(socio);
@@ -85,13 +87,13 @@ public class Main {
     private static void flujoDatos(){
         Socio socio1 = new RegistroAnual().crearSocio("Matias Martinez");
         registrados.add(socio1);
-        socio1.cobrarCuota("Tarjeta de debito");
+        socio1.cobrarCuota("Tarjeta de debito").imprimirFactura();
         Socio socio2 = new RegistroSemanal().crearSocio("Julieta Vargas");
         registrados.add(socio2);
-        socio2.cobrarCuota("Efectivo");
+        socio2.cobrarCuota("Efectivo").imprimirFactura();;
         Socio socio3 = new RegistroMensual().crearSocio("Pedro Lopez");
         registrados.add(socio3);
-        socio3.cobrarCuota("Transferencia Bancaria");
+        socio3.cobrarCuota("Transferencia Bancaria").imprimirFactura();;
         listarSocios();
         registrados.clear();
     }

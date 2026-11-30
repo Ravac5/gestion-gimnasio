@@ -12,6 +12,6 @@ class SocioSemanal extends Socio{
 
     @Override
     public String getTipoSocio() {
-        return "Socio Semanal";
+        return "Semanal";
     }
 }

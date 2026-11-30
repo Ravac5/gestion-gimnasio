@@ -12,6 +12,6 @@ class SocioAnual extends Socio{
 
     @Override
     public String getTipoSocio() {
-        return "Socio Anual";
+        return "Anual";
     }
 }
